@@ -156,3 +156,9 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# keys and certificates
+*.key
+*.cert
+*.csr
+*.pem
