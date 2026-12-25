@@ -1,8 +1,8 @@
-// Parse Keys
+// Parse keys. They come from the environment, so they are not in the code.
 
 const PARSE_BASE_URL = 'https://parseapi.back4app.com/';
-const PARSE_APP_ID   = 'gUpraAvGUv44Gl88sFR7DiDpuWGCl4z59xeP8PgW';
-const PARSE_JS_KEY   = 'b1rryIdHNtOJh2b5OlOx6uxpbRRRVQN5NVCt0mYk';
+const PARSE_APP_ID   = process.env.PARSE_APP_ID;
+const PARSE_JS_KEY   = process.env.PARSE_JS_KEY;
 
 const TCP_GATE_HOST = 'gavinjakubik.me';
 const TCP_GATE_PORT = 5051
